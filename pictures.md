@@ -56,7 +56,7 @@ Close-up view of the multiplexer signal where it swiches.
   Your browser does not support the video tag.
 </video>
 
-Video showing the effect of adding an additional capacitor to the multiplexing signal to increase the delay.
+Video showing the effect of adding an additional capacitor to the PWM timing capacitor to decrease frequency.
 
 ---
 
