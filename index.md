@@ -36,6 +36,7 @@ You can mount this clock on a wall using 3M screws, which can be attached to a w
 *Rendered image of the Discrete Digital Clock*
 
 For a more detailed preview of the clock internals, see the [Overview](overview.md).
+Project files are available on [GitHub](https://github.com/blazjerman/DDC-Manual).
 
 ---
 
