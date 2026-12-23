@@ -6,6 +6,6 @@ permalink: /contact/
 
 Questions about the DDC, an error in this manual, or licence and commercial use:
 
-**blaz.jerman5@gmail.com**
+**Email:** [blaz.jerman5@gmail.com](mailto:blaz.jerman5@gmail.com)
 
 Orders and shipping go through Etsy: [Purchase](buy.md).
