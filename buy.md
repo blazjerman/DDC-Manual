@@ -12,7 +12,6 @@ You can buy official versions or physical copies of this project on Etsy:
 
 ---
 
-Questions before ordering? Write to me — see [Contact](contact.md) — or use Etsy
-messaging so the conversation stays attached to your order.
+Questions before ordering? See [Contact](contact.md).
 
 Thank you for supporting my work!
